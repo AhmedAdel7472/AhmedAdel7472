@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmed Adel Rasmy</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Data+Scientist;AI+Engineer;Machine+Learning+%7C+RAG+%7C+Data+Engineering" alt="Data Scientist, AI Engineer, RAG, Data Engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Data+Scientist;AI+Engineer;%7C+RAG+%7C+Data+Engineering" alt="Data Scientist, AI Engineer, RAG, Data Engineering" />
 </p>
 
 <p align="center">
